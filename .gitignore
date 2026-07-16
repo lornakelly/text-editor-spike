@@ -1,0 +1,7 @@
+node_modules
+dist
+*.local
+.DS_Store
+
+# README.md is ignored by the global core.excludesFile; keep it in this repo.
+!README.md
